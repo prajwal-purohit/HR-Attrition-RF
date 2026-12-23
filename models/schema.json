@@ -1,0 +1,217 @@
+{
+  "fields": {
+    "Age": {
+      "type": "integer",
+      "min": 18,
+      "max": 60,
+      "default": 36
+    },
+    "BusinessTravel": {
+      "type": "category",
+      "options": [
+        "Non-Travel",
+        "Travel_Frequently",
+        "Travel_Rarely"
+      ],
+      "default": "Travel_Rarely"
+    },
+    "DailyRate": {
+      "type": "integer",
+      "min": 102,
+      "max": 1499,
+      "default": 802
+    },
+    "Department": {
+      "type": "category",
+      "options": [
+        "Human Resources",
+        "Research & Development",
+        "Sales"
+      ],
+      "default": "Research & Development"
+    },
+    "DistanceFromHome": {
+      "type": "integer",
+      "min": 1,
+      "max": 29,
+      "default": 7
+    },
+    "Education": {
+      "type": "integer",
+      "min": 1,
+      "max": 5,
+      "default": 3
+    },
+    "EducationField": {
+      "type": "category",
+      "options": [
+        "Human Resources",
+        "Life Sciences",
+        "Marketing",
+        "Medical",
+        "Other",
+        "Technical Degree"
+      ],
+      "default": "Life Sciences"
+    },
+    "EnvironmentSatisfaction": {
+      "type": "integer",
+      "min": 1,
+      "max": 4,
+      "default": 3
+    },
+    "Gender": {
+      "type": "category",
+      "options": [
+        "Female",
+        "Male"
+      ],
+      "default": "Male"
+    },
+    "HourlyRate": {
+      "type": "integer",
+      "min": 30,
+      "max": 100,
+      "default": 66
+    },
+    "JobInvolvement": {
+      "type": "integer",
+      "min": 1,
+      "max": 4,
+      "default": 3
+    },
+    "JobLevel": {
+      "type": "integer",
+      "min": 1,
+      "max": 5,
+      "default": 2
+    },
+    "JobRole": {
+      "type": "category",
+      "options": [
+        "Healthcare Representative",
+        "Human Resources",
+        "Laboratory Technician",
+        "Manager",
+        "Manufacturing Director",
+        "Research Director",
+        "Research Scientist",
+        "Sales Executive",
+        "Sales Representative"
+      ],
+      "default": "Research Scientist"
+    },
+    "JobSatisfaction": {
+      "type": "integer",
+      "min": 1,
+      "max": 4,
+      "default": 3
+    },
+    "MaritalStatus": {
+      "type": "category",
+      "options": [
+        "Divorced",
+        "Married",
+        "Single"
+      ],
+      "default": "Married"
+    },
+    "MonthlyIncome": {
+      "type": "integer",
+      "min": 1009,
+      "max": 19999,
+      "default": 4919
+    },
+    "MonthlyRate": {
+      "type": "integer",
+      "min": 2094,
+      "max": 26999,
+      "default": 14236
+    },
+    "NumCompaniesWorked": {
+      "type": "integer",
+      "min": 0,
+      "max": 9,
+      "default": 2
+    },
+    "OverTime": {
+      "type": "category",
+      "options": [
+        "No",
+        "Yes"
+      ],
+      "default": "No"
+    },
+    "PercentSalaryHike": {
+      "type": "integer",
+      "min": 11,
+      "max": 25,
+      "default": 14
+    },
+    "PerformanceRating": {
+      "type": "integer",
+      "min": 3,
+      "max": 4,
+      "default": 3
+    },
+    "RelationshipSatisfaction": {
+      "type": "integer",
+      "min": 1,
+      "max": 4,
+      "default": 3
+    },
+    "StockOptionLevel": {
+      "type": "integer",
+      "min": 0,
+      "max": 3,
+      "default": 1
+    },
+    "TotalWorkingYears": {
+      "type": "integer",
+      "min": 0,
+      "max": 40,
+      "default": 10
+    },
+    "TrainingTimesLastYear": {
+      "type": "integer",
+      "min": 0,
+      "max": 6,
+      "default": 3
+    },
+    "WorkLifeBalance": {
+      "type": "integer",
+      "min": 1,
+      "max": 4,
+      "default": 3
+    },
+    "YearsAtCompany": {
+      "type": "integer",
+      "min": 0,
+      "max": 40,
+      "default": 5
+    },
+    "YearsInCurrentRole": {
+      "type": "integer",
+      "min": 0,
+      "max": 18,
+      "default": 3
+    },
+    "YearsSinceLastPromotion": {
+      "type": "integer",
+      "min": 0,
+      "max": 15,
+      "default": 1
+    },
+    "YearsWithCurrManager": {
+      "type": "integer",
+      "min": 0,
+      "max": 17,
+      "default": 3
+    }
+  },
+  "target": {
+    "0": "No",
+    "1": "Yes"
+  },
+  "training_sklearn_version": "1.9.0"
+}
